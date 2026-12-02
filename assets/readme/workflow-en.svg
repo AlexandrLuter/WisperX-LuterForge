@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="562" viewBox="0 0 1200 562" role="img" aria-labelledby="title description">
+  <title id="title">One video, two subtitle outputs</title>
+  <desc id="description">The source is a test video. WhisperX aligns speech to the video. The SRT is editable and the video copy retains a selectable subtitle track.</desc>
+  <rect x="1" y="1" width="1198" height="560" rx="30" fill="#201629" stroke="#644d77" stroke-width="2"/>
+  <g font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="650">
+    <g id="input">
+      <text x="78" y="104" fill="#f6efff" font-size="51">Speech in the MP4</text>
+      <rect x="76" y="121" width="1048" height="139" rx="17" fill="#281b35" stroke="#5d4474" stroke-width="2"/>
+      <path d="M84 191h1032" stroke="#624b76" stroke-width="2"/>
+      <path d="M84.0 189.3v3.4 M95.7 155.5v71.0 M107.5 159.7v62.5 M119.2 157.9v66.2 M130.9 156.6v68.8 M142.6 171.2v39.6 M154.4 155.8v70.4 M166.1 149.9v82.1 M177.8 160.6v60.9 M189.5 154.9v72.2 M201.3 172.5v37.1 M213.0 185.6v10.9 M224.7 159.3v63.4 M236.5 157.5v67.0 M248.2 163.9v54.2 M259.9 167.5v47.0 M271.6 178.3v25.4 M283.4 189.1v3.8 M295.1 189.3v3.4 M306.8 189.3v3.4 M318.5 189.3v3.4 M330.3 189.3v3.4 M342.0 189.3v3.4 M353.7 189.3v3.4 M365.5 189.3v3.4 M377.2 189.3v3.4 M388.9 189.2v3.7 M400.6 163.5v54.9 M412.4 149.0v84.0 M424.1 150.3v81.5 M435.8 179.4v23.1 M447.5 162.9v56.2 M459.3 181.3v19.4 M471.0 162.5v56.9 M482.7 164.5v52.9 M494.5 160.8v60.3 M506.2 165.3v51.4 M517.9 170.9v40.2 M529.6 168.7v44.6 M541.4 174.3v33.4 M553.1 163.5v55.0 M564.8 161.0v60.1 M576.5 163.8v54.4 M588.3 164.6v52.8 M600.0 189.3v3.4 M611.7 158.4v65.2 M623.5 157.0v68.0 M635.2 169.3v43.4 M646.9 167.7v46.7 M658.6 180.6v20.7 M670.4 189.3v3.4 M682.1 189.3v3.4 M693.8 189.3v3.4 M705.5 189.3v3.4 M717.3 189.3v3.4 M729.0 189.3v3.4 M740.7 189.3v3.4 M752.5 189.3v3.4 M764.2 189.3v3.4 M775.9 184.0v14.0 M787.6 164.0v53.9 M799.4 157.4v67.3 M811.1 187.6v6.8 M822.8 169.3v43.4 M834.5 180.0v21.9 M846.3 156.3v69.4 M858.0 159.4v63.1 M869.7 184.3v13.4 M881.5 154.8v72.5 M893.2 158.1v65.8 M904.9 161.5v59.0 M916.6 170.3v41.3 M928.4 166.5v49.0 M940.1 164.6v52.9 M951.8 165.9v50.1 M963.5 164.5v52.9 M975.3 163.9v54.2 M987.0 167.3v47.5 M998.7 166.0v50.1 M1010.5 173.8v34.4 M1022.2 187.8v6.5 M1033.9 189.3v3.4 M1045.6 189.3v3.4 M1057.4 189.3v3.4 M1069.1 189.3v3.4 M1080.8 189.3v3.4 M1092.5 189.3v3.4 M1104.3 189.3v3.4 M1116.0 189.3v3.4" stroke="#c3a2eb" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="alignment">
+      <rect x="106.5" y="133" width="894.0" height="115" rx="8" fill="#ecd7ff" fill-opacity=".09" stroke="#e6d6ff" stroke-opacity=".18"/>
+      <path d="M106.5 132v117M1000.5 132v117" stroke="#f5b686" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="106.5" cy="248" r="5" fill="#f5b686"/><circle cx="1000.5" cy="248" r="5" fill="#f5b686"/>
+      <path d="M106.5 247v23h894.0v-23" fill="none" stroke="#f5b686" stroke-width="2.5"/>
+      <text x="80" y="320" fill="#e6d6ff" font-size="45">Align speech to timestamps</text>
+    </g>
+    <g id="exports">
+      <rect x="76" y="347" width="1048" height="78" rx="13" fill="#442d40" stroke="#a97868" stroke-width="2"/>
+      <path d="M86 361v50" stroke="#f5b686" stroke-width="5" stroke-linecap="round"/>
+      <text x="110" y="400" fill="#f5b686" font-size="42">SRT for editing</text>
+      <text x="1092" y="397" text-anchor="end" fill="#f6efff" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="37" font-weight="700">00:00:00,166 → 00:00:06,774</text>
+      <rect x="76" y="435" width="1048" height="78" rx="13" fill="#30213f" stroke="#7d6499" stroke-width="2"/>
+      <text x="110" y="488" fill="#e6d6ff" font-size="42">MP4 with a subtitle track</text>
+      <rect x="973" y="461" width="118" height="29" rx="7" fill="#a88ac9"/>
+      <path d="M988 475h23m10 0h22m10 0h24" stroke="#241532" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

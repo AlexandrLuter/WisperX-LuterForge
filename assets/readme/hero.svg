@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title description">
+  <title id="title">WisperX LuterForge</title>
+  <desc id="description">A video filmstrip and its audio waveform split into a subtitle track and a separate SRT file.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#16101e"/><stop offset="1" stop-color="#332044"/>
+    </linearGradient>
+    <radialGradient id="studio">
+      <stop stop-color="#9d79c9" stop-opacity=".36"/><stop offset="1" stop-color="#604078" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x2=".24" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#7e6a90"/><stop offset=".18" stop-color="#463653"/><stop offset="1" stop-color="#291e35"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#c5a5ed" stop-opacity=".85"/><stop offset=".56" stop-color="#8560b1" stop-opacity=".88"/><stop offset="1" stop-color="#4f3565" stop-opacity=".93"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".4" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f8ccad"/><stop offset="1" stop-color="#d99165"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#0e0914" stop-opacity=".8"/><stop offset="1" stop-color="#0e0914" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="418" rx="31" fill="url(#background)" stroke="#624e75"/>
+  <ellipse cx="903" cy="199" rx="290" ry="192" fill="url(#studio)"/>
+  <ellipse cx="854" cy="361" rx="285" ry="46" fill="url(#shadow)"/>
+  <path d="M59 73h71" stroke="#f5b686" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#f6efff" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" letter-spacing="-2">
+    <text x="54" y="196" font-size="118">WisperX</text>
+    <text x="56" y="308" font-size="105">LuterForge</text>
+  </g>
+  <g id="video-filmstrip" transform="translate(672 144) rotate(-13) skewX(-5)">
+    <rect x="4" y="12" width="455" height="151" rx="16" fill="#170e21"/>
+    <rect width="455" height="151" rx="16" fill="url(#metal)" stroke="#ad95c4" stroke-width="1.5"/>
+    <g stroke="#c4afd3" stroke-opacity=".66" stroke-width="4" stroke-linecap="round"><path d="M24 13h16M24 137h16"/>
+<path d="M53 13h16M53 137h16"/>
+<path d="M82 13h16M82 137h16"/>
+<path d="M111 13h16M111 137h16"/>
+<path d="M140 13h16M140 137h16"/>
+<path d="M169 13h16M169 137h16"/>
+<path d="M198 13h16M198 137h16"/>
+<path d="M227 13h16M227 137h16"/>
+<path d="M256 13h16M256 137h16"/>
+<path d="M285 13h16M285 137h16"/>
+<path d="M314 13h16M314 137h16"/>
+<path d="M343 13h16M343 137h16"/>
+<path d="M372 13h16M372 137h16"/>
+<path d="M401 13h16M401 137h16"/>
+<path d="M430 13h16M430 137h16"/></g>
+    <path d="M39 107l36-42 25 23 19-17 20 24v12z" fill="#76608d" opacity=".39"/><rect x="25" y="29" width="116" height="90" rx="9" fill="none" stroke="#9785a9" stroke-opacity=".37"/>
+<path d="M175 107l36-42 25 23 19-17 20 24v12z" fill="#76608d" opacity=".50"/><rect x="161" y="29" width="116" height="90" rx="9" fill="none" stroke="#9785a9" stroke-opacity=".37"/>
+<path d="M311 107l36-42 25 23 19-17 20 24v12z" fill="#76608d" opacity=".44"/><rect x="297" y="29" width="116" height="90" rx="9" fill="none" stroke="#9785a9" stroke-opacity=".37"/>
+    <rect x="78" y="91" width="134" height="15" rx="5" fill="#211627"/>
+    <path d="M88 98.5h40m7 0h24m7 0h35" stroke="#e6d6ff" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="430" y="106" text-anchor="end" fill="#f6efff" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="25" font-weight="700">MP4</text>
+  </g>
+  <g id="waveform-glass" transform="translate(624 239) rotate(-13) skewX(-5)">
+    <rect x="4" y="8" width="378" height="111" rx="16" fill="#281839"/>
+    <rect width="378" height="111" rx="16" fill="url(#glass)" stroke="#dcc1f4" stroke-width="1.8"/>
+    <path d="M26 58h322M44 21h288" fill="none" stroke="#e8d6f7" stroke-opacity=".41" stroke-linecap="round"/>
+    <path d="M38.0 31.8v52.4 M44.9 33.9v48.2 M51.8 32.6v50.8 M58.7 27.7v60.6 M65.6 31.4v53.3 M72.5 39.5v37.1 M79.5 33.3v49.4 M86.4 36.2v43.6 M93.3 46.4v23.2 M100.2 56.3v3.4 M107.1 56.3v3.4 M114.0 56.3v3.4 M120.9 56.3v3.4 M127.8 41.9v32.3 M134.7 27.0v62.0 M141.6 37.3v41.5 M148.5 37.6v40.9 M155.5 37.0v42.0 M162.4 35.7v44.5 M169.3 41.6v32.9 M176.2 35.8v44.3 M183.1 37.9v40.2 M190.0 42.7v30.5 M196.9 32.9v50.2 M203.8 40.8v34.4 M210.7 55.5v5.1 M217.6 56.3v3.4 M224.5 56.3v3.4 M231.5 56.3v3.4 M238.4 56.3v3.4 M245.3 33.8v48.4 M252.2 33.2v49.7 M259.1 42.0v32.1 M266.0 32.4v51.3 M272.9 31.2v53.5 M279.8 36.2v43.5 M286.7 39.2v37.5 M293.6 38.5v39.0 M300.5 38.0v40.0 M307.5 39.5v36.9 M314.4 46.9v22.1 M321.3 56.3v3.4 M328.2 56.3v3.4 M335.1 56.3v3.4 M342.0 56.3v3.4" stroke="#f3e7ff" stroke-width="3.3" stroke-linecap="round"/>
+    <path d="M63 15v81m189-81v81" stroke="#fdd1ac" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="63" cy="15" r="4" fill="#ffd7b7"/><circle cx="252" cy="15" r="4" fill="#ffd7b7"/>
+  </g>
+  <g id="srt-file" transform="translate(865 300) rotate(-13) skewX(-5)">
+    <path d="M0 26A13 13 0 0 1 13 13h207v68H13A13 13 0 0 1 0 68z" fill="#754832"/>
+    <path d="M0 13A13 13 0 0 1 13 0h189l18 18v51H13A13 13 0 0 1 0 56z" fill="url(#paper)" stroke="#ffdabe" stroke-width="1.5"/>
+    <path d="M202 1v18h17M24 50h167" fill="none" stroke="#885339" stroke-width="1.7" stroke-opacity=".7"/>
+    <text x="22" y="34" fill="#321b29" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" font-size="22">SRT</text>
+    <text x="82" y="34" fill="#452537" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" font-size="19">00:00:00,166</text>
+    <path d="M24 56h18m15 0h21m15 0h45m16 0h37" stroke="#713e2a" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+.codegraph/
+Core/.venv/
+Core/cache/
+Core/Python/
+Core/tools/
+Core/*.log
+Output/
+Input/
+Listener Folder/
+__pycache__/
+
+.understand-anything/
+Core/bin/*.exe
+Core/bin/*.dll
+Core/bin/ffmpeg-LICENSE.txt
+Core/install-mode.txt
+/config.json
+.env
+.env.*
+*.zip
+Core/.mcp-venv/
+Core/agent-worker.lock
