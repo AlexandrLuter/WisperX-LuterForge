@@ -8,9 +8,9 @@ Sign in to GitHub with an account that has access to this repository. Follow the
 
 ![WisperX LuterForge banner showing an audio waveform aligned to an SRT file and a video subtitle track](assets/readme/hero.svg)
 
-![Terminal run that transcribes a short MP4 and creates a separate SRT file and a video copy with a subtitle track](assets/readme/demo-en.gif)
+![Windows terminal recording showing an SRT and MP4 subtitle track, a two-file batch, and a rerun that skips finished files](assets/readme/demo-en.gif)
 
-You have a short tutorial to caption. Use the SRT to edit the captions, or open the second MP4 and select its subtitle track in a compatible player. The demo uses synthetic speech and shortens waiting times. [Static frame](assets/readme/demo-en.png) · [Try the tutorial](#caption-a-short-tutorial)
+You have a short tutorial to caption. Use the SRT to edit the captions, or open the second MP4 and select its subtitle track in a compatible player. The terminal recording also shows a two-file batch and what happens when you run it again with completed results in place. The clips use synthetic speech and waiting times are shortened. [Static results](assets/readme/demo-en.png) · [Try the tutorial](#caption-a-short-tutorial)
 
 ## 📥 Quick start
 
@@ -69,7 +69,7 @@ Use Windows 10 or 11 (64-bit) and a writable folder. Allow about 20–25 GB of f
 - **Stage progress and diagnostics.** Follow the current stage and elapsed time in the console. Run `START.bat --verbose` for detailed diagnostics.
 - **Local recognition with optional gated models.** The CLI processes media and saves results on your PC. Dependencies and model weights can be downloaded during setup and use. Speaker labeling needs separate access to the pyannote model. [Data and network access](#data-and-network-access)
 
-![How a recording becomes aligned text, a separate SRT file and a video subtitle track](assets/readme/workflow-en.gif)
+![Audio is extracted from the MP4 and aligned to timestamps, then exported as an SRT and a separate track in the video copy](assets/readme/workflow-en.gif)
 
 [Static workflow](assets/readme/workflow-en.svg)
 
@@ -119,7 +119,7 @@ Edit `config.json` beside `START.bat`. The [example configuration](config.exampl
 
 ### Data and network access
 
-Transcription runs on your PC. Recordings, transcripts and logs remain on local disk during ordinary CLI use. The installer downloads dependencies, model libraries may fetch weights, and dependencies can send usage metadata. If you connect an MCP client, it receives the transcript when it calls `read_result`. What happens to that text next depends on the client. [pyannote telemetry documentation](https://github.com/pyannote/pyannote-audio#telemetry)
+Transcription runs on your PC. Recordings, transcripts and logs remain on local disk during ordinary CLI use. The installer downloads dependencies, and model libraries may fetch weights. The sample runs with `HF_HUB_OFFLINE=1` once the required speech and alignment weights are cached. A different model or language may need further downloads. Dependencies can send usage metadata. If you connect an MCP client, it receives the transcript when it calls `read_result`. What happens to that text next depends on the client. [pyannote telemetry documentation](https://github.com/pyannote/pyannote-audio#telemetry)
 
 <details>
 <summary>Installation, performance and logs</summary>
@@ -147,4 +147,4 @@ The server keeps job IDs for the current session. Output remains in `Output\agen
 
 ## Credits and license
 
-WisperX LuterForge was created by [Alexandr_Luter](https://github.com/AlexandrLuter). It uses [WhisperX](https://github.com/m-bain/whisperX), [pyannote.audio](https://github.com/pyannote/pyannote-audio) and [FFmpeg](https://ffmpeg.org/) under their own license terms. The repository has no separate license for the WisperX LuterForge source code.
+WisperX LuterForge was created by [Alexandr Luter](https://github.com/AlexandrLuter). It uses [WhisperX](https://github.com/m-bain/whisperX), [pyannote.audio](https://github.com/pyannote/pyannote-audio) and [FFmpeg](https://ffmpeg.org/) under their own license terms. The repository has no separate license for the WisperX LuterForge source code.

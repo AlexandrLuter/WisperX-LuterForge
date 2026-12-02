@@ -1,30 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="562" viewBox="0 0 1200 562" role="img" aria-labelledby="title description">
-  <title id="title">Два вида субтитров из одного видео</title>
-  <desc id="description">WhisperX сопоставляет речь тестового видео с таймкодами. Готовый SRT можно править, а в копии видео есть отдельная дорожка субтитров.</desc>
-  <rect x="1" y="1" width="1198" height="560" rx="30" fill="#201629" stroke="#644d77" stroke-width="2"/>
-  <g font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="650">
-    <g id="input">
-      <text x="78" y="104" fill="#f6efff" font-size="51">Речь в видео MP4</text>
-      <rect x="76" y="121" width="1048" height="139" rx="17" fill="#281b35" stroke="#5d4474" stroke-width="2"/>
-      <path d="M84 191h1032" stroke="#624b76" stroke-width="2"/>
-      <path d="M84.0 183.2v15.6 M95.7 149.0v84.0 M107.5 175.5v31.0 M119.2 160.7v60.7 M130.9 161.4v59.2 M142.6 184.9v12.3 M154.4 171.5v38.9 M166.1 162.2v57.6 M177.8 164.7v52.6 M189.5 185.6v10.8 M201.3 171.6v38.7 M213.0 164.8v52.4 M224.7 157.1v67.8 M236.5 164.1v53.8 M248.2 179.8v22.4 M259.9 178.9v24.2 M271.6 176.9v28.1 M283.4 189.3v3.4 M295.1 189.3v3.4 M306.8 189.3v3.4 M318.5 189.3v3.4 M330.3 189.3v3.4 M342.0 189.3v3.4 M353.7 189.3v3.4 M365.5 189.3v3.4 M377.2 167.7v46.5 M388.9 166.6v48.9 M400.6 169.4v43.1 M412.4 166.3v49.4 M424.1 170.4v41.2 M435.8 170.0v41.9 M447.5 162.0v58.0 M459.3 162.6v56.9 M471.0 163.1v55.8 M482.7 170.5v40.9 M494.5 181.7v18.6 M506.2 187.7v6.6 M517.9 162.1v57.9 M529.6 167.9v46.3 M541.4 172.2v37.6 M553.1 171.9v38.1 M564.8 186.8v8.4 M576.5 175.1v31.7 M588.3 157.9v66.2 M600.0 161.9v58.1 M611.7 166.7v48.6 M623.5 174.0v34.1 M635.2 174.0v34.1 M646.9 186.5v9.0 M658.6 158.4v65.2 M670.4 170.0v42.0 M682.1 174.8v32.4 M693.8 173.5v34.9 M705.5 186.8v8.5 M717.3 189.3v3.4 M729.0 189.3v3.4 M740.7 189.3v3.4 M752.5 189.3v3.4 M764.2 189.3v3.4 M775.9 189.3v3.4 M787.6 189.3v3.4 M799.4 189.3v3.4 M811.1 189.3v3.4 M822.8 159.7v62.7 M834.5 154.5v72.9 M846.3 162.1v57.8 M858.0 170.7v40.6 M869.7 171.5v39.1 M881.5 174.8v32.5 M893.2 171.1v39.9 M904.9 187.0v8.1 M916.6 168.8v44.4 M928.4 171.3v39.3 M940.1 168.4v45.2 M951.8 170.0v42.0 M963.5 166.7v48.7 M975.3 164.5v53.1 M987.0 169.0v44.0 M998.7 179.9v22.2 M1010.5 168.2v45.6 M1022.2 166.1v49.8 M1033.9 177.2v27.7 M1045.6 189.3v3.4 M1057.4 189.3v3.4 M1069.1 189.3v3.4 M1080.8 189.3v3.4 M1092.5 189.3v3.4 M1104.3 189.3v3.4 M1116.0 189.3v3.4" stroke="#c3a2eb" stroke-width="4" stroke-linecap="round"/>
-    </g>
-    <g id="alignment">
-      <rect x="98.0" y="133" width="274.3" height="115" rx="8" fill="#ecd7ff" fill-opacity=".09" stroke="#e6d6ff" stroke-opacity=".18"/>
-      <path d="M98.0 132v117M372.3 132v117" stroke="#f5b686" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="98.0" cy="248" r="5" fill="#f5b686"/><circle cx="372.3" cy="248" r="5" fill="#f5b686"/>
-      <path d="M98.0 247v23h274.3v-23" fill="none" stroke="#f5b686" stroke-width="2.5"/>
-      <text x="80" y="320" fill="#e6d6ff" font-size="45">Сопоставить речь с таймкодами</text>
-    </g>
-    <g id="exports">
-      <rect x="76" y="347" width="1048" height="78" rx="13" fill="#442d40" stroke="#a97868" stroke-width="2"/>
-      <path d="M86 361v50" stroke="#f5b686" stroke-width="5" stroke-linecap="round"/>
-      <text x="110" y="400" fill="#f5b686" font-size="42">SRT для правки</text>
-      <text x="1092" y="397" text-anchor="end" fill="#f6efff" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="37" font-weight="700">00:00:00,138 → 00:00:02,842</text>
-      <rect x="76" y="435" width="1048" height="78" rx="13" fill="#30213f" stroke="#7d6499" stroke-width="2"/>
-      <text x="110" y="488" fill="#e6d6ff" font-size="42">MP4 с дорожкой субтитров</text>
-      <rect x="973" y="461" width="118" height="29" rx="7" fill="#a88ac9"/>
-      <path d="M988 475h23m10 0h22m10 0h24" stroke="#241532" stroke-width="4" stroke-linecap="round"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="605" viewBox="0 0 1200 605" role="img" aria-labelledby="title description">
+ <title id="title">Два файла субтитров из MP4</title>
+ <desc id="description">Из тестового MP4 извлекается звук. Полученный интервал используется в отдельном SRT и в дорожке внутри копии MP4.</desc>
+ <rect x="1" y="1" width="1198" height="603" rx="29" fill="#201629" stroke="#674e7a" stroke-width="2"/>
+ <g font-family="Segoe UI, DejaVu Sans, sans-serif">
+  <text x="78" y="80" fill="#f6efff" font-size="55" font-weight="680">Извлечь звук</text>
+  <text x="1120" y="79" text-anchor="end" fill="#e6d6ff" font-family="Consolas,monospace" font-size="46">MP4</text>
+  <rect x="77" y="111" width="1046" height="150" rx="19" fill="#2c1f3a" stroke="#6b5282" stroke-width="2"/>
+  <path d="M97 188h1006" stroke="#654f7a" stroke-width="2"/>
+  <path d="M97.00 157.75v60.50 M109.90 143.00v90.00 M122.79 171.53v32.94 M135.69 155.90v64.20 M148.59 168.99v38.02 M161.49 167.76v40.49 M174.38 159.29v57.41 M187.28 157.58v60.83 M200.18 174.62v26.77 M213.08 167.87v40.26 M225.97 151.96v72.08 M238.87 156.72v62.56 M251.77 168.72v38.55 M264.67 181.84v12.31 M277.56 173.56v28.88 M290.46 186.30v3.40 M303.36 186.30v3.40 M316.26 186.30v3.40 M329.15 186.30v3.40 M342.05 186.30v3.40 M354.95 186.30v3.40 M367.85 186.30v3.40 M380.74 163.92v48.17 M393.64 162.37v51.27 M406.54 162.08v51.85 M419.44 162.45v51.11 M432.33 166.14v43.72 M445.23 169.63v36.74 M458.13 157.39v61.22 M471.03 157.98v60.04 M483.92 166.67v42.66 M496.82 178.59v18.82 M509.72 181.27v13.46 M522.62 157.43v61.13 M535.51 184.85v6.30 M548.41 168.18v39.64 M561.31 184.23v7.53 M574.21 182.02v11.96 M587.10 152.83v70.33 M600.00 157.29v61.42 M612.90 164.55v46.90 M625.79 170.37v35.25 M638.69 178.97v18.05 M651.59 153.43v69.15 M664.49 158.84v58.32 M677.38 170.18v35.65 M690.28 169.92v36.15 M703.18 183.84v8.32 M716.08 186.30v3.40 M728.97 186.30v3.40 M741.87 186.30v3.40 M754.77 186.30v3.40 M767.67 186.30v3.40 M780.56 186.30v3.40 M793.46 186.30v3.40 M806.36 184.53v6.94 M819.26 149.15v77.69 M832.15 154.06v67.88 M845.05 157.49v61.02 M857.95 176.04v23.92 M870.85 167.68v40.65 M883.74 167.25v41.50 M896.64 184.05v7.90 M909.54 164.80v46.39 M922.44 165.12v45.76 M935.33 164.34v47.31 M948.23 163.36v49.29 M961.13 160.06v55.87 M974.03 165.02v45.96 M986.92 169.59v36.82 M999.82 164.13v47.74 M1012.72 161.83v52.34 M1025.62 173.78v28.43 M1038.51 186.30v3.40 M1051.41 186.30v3.40 M1064.31 186.30v3.40 M1077.21 186.30v3.40 M1090.10 186.30v3.40 M1103.00 186.30v3.40" fill="none" stroke="#c3a2eb" stroke-width="4" stroke-linecap="round"/>
+  <g id="alignment">
+   <path d="M110.65 137v103H378.04V137" fill="none" stroke="#f5b686" stroke-width="3"/>
+   <circle cx="110.65" cy="240" r="5" fill="#f5b686"/><circle cx="378.04" cy="240" r="5" fill="#f5b686"/>
+   <text x="78" y="330" fill="#e6d6ff" font-size="49" font-weight="670">Сверить речь с таймкодами</text>
+   <text x="80" y="383" fill="#f5b686" font-size="45" font-weight="650" font-family="Consolas,monospace">00:00:00,138 → 00:00:02,842</text>
   </g>
+  <g id="export-panels">
+   <rect x="77" y="466" width="510" height="90" rx="17" fill="#442d40" stroke="#bd8c79" stroke-width="2"/>
+   <text x="105" y="525" fill="#ffd7b7" font-size="42" font-weight="670">Править SRT</text>
+   <rect x="614" y="466" width="509" height="90" rx="17" fill="#322242" stroke="#8965ad" stroke-width="2"/>
+   <text x="642" y="525" fill="#e6d6ff" font-size="39" font-weight="670">Выбрать дорожку в MP4</text>
+  </g>
+  <g id="connectors" fill="none" stroke="#c2a8de" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M600 409v17H332v40M600 426h268v40"/>
+   <circle cx="600" cy="409" r="5" fill="#f5b686" stroke="none"/>
+   <path d="m326 457 6 8 6-8m524 0 6 8 6-8"/>
+  </g>
+ </g>
 </svg>
